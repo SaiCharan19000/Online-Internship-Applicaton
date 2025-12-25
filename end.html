@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHARAT INTERNSHIP</title>
+<link rel="icon" type="image/x-icon" href="https://lh4.googleusercontent.com/1_GD-qDPhYtj46KNnaxJoWRd2s9S8Hccwd_clWwnbm1IdUCQGpavPB-tdXmuyY9jGpTkiq3Lr7S6KYl7tq1us1hGpbjCRAuoGg1EOLG8lgfPCmmaAw8tlnVjgJeP4eT4jg=w1280">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>BHARAT INTERNSHIP</h1>
+  </header>
+  <main class="end">
+    <p style="float=center"><strong>Thank you for Registering. Our team will email you the company details.</strong></p>
+    <button onclick="generateApplicationID()" id="generateButton">Generate Application ID</button>
+    <p id="applicationID"></p>
+    <a href="home.html"><button>Go back to Home</button></a>
+ <br>
+  <br>
+  <br>
+ <br>
+  <br>
+  <br>
+<br>
+
+<br>
+<br>
+  <br>
+<br><br>
+<br><br>
+<br>
+  </main>
+  <footer>
+    &copy;BHARAT INTERNSHIP 2024
+  </footer>
+
+  <script>
+    function generateApplicationID() {
+      const generateButton = document.getElementById('generateButton');
+      const applicationIDElement = document.getElementById('applicationID');
+
+      if (!generateButton.disabled) {
+        const applicationID = 'BHI' + Math.floor(Math.random() * 1000000);
+        applicationIDElement.innerHTML = 'Your Application ID: ' + applicationID;
+
+        // Disable the button after generating the ID
+        generateButton.disabled = true;
+      }
+    }
+  </script>
+</body>
+</html>

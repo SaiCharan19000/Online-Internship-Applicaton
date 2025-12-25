@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+  <link rel="icon" type="image/x-icon" href="https://lh4.googleusercontent.com/1_GD-qDPhYtj46KNnaxJoWRd2s9S8Hccwd_clWwnbm1IdUCQGpavPB-tdXmuyY9jGpTkiq3Lr7S6KYl7tq1us1hGpbjCRAuoGg1EOLG8lgfPCmmaAw8tlnVjgJeP4eT4jg=w1280">
+  <title>BHARAT INTERNSHIP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>BHARAT INTERNSHIP</h1>
+  </header>
+  <main>
+    <div ng-app="internshipApp" ng-controller="internshipController" class="main-content">
+      <div class="applicationid">
+        <p>Application ID:</p> 
+<input type="text" ng-model="name">
+        <p>Your ID is: {{name}}</p>
+        <button ng-click="checkStatus()">Check Status</button>
+        <div ng-show="showDetails">
+          <p>Details for Application ID {{name}}:</p>
+          <p>Status: {{status}}</p>
+         >
+        </div>
+      </div>
+      <div class="home">
+        <a href="home.html"><button>Back to Home</button></a>
+      </div>
+    </div>
+ <br>
+  <br>
+  <br>
+ <br>
+  <br>
+  <br>
+<br>
+<br>
+<br>
+<br>
+
+
+  </main>
+  <footer>
+    BHARAT INTERNSHIP 2024
+  </footer>
+<script>
+  angular.module('internshipApp', []).controller('internshipController', function($scope) {
+    $scope.showDetails = false;
+
+    $scope.checkStatus = function() {
+      const applicationId = $scope.name;
+
+      // Example logic to fetch details based on the application ID
+      // Replace this with your actual data retrieval logic
+
+      if (applicationId && applicationId.startsWith('BHI') && /^\d+$/.test(applicationId.slice(3))) {
+        $scope.showDetails = true;
+        // Example details, replace with your actual details
+        $scope.status = 'Approved';
+        // Remove "Department" and "Start Date" details
+      } else {
+        // Handle the case where the application ID is not valid
+        alert('Invalid Application ID.');
+        $scope.showDetails = false;
+      }
+    };
+  });
+</script>
+;
+  </script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHARAT INTERNSHIP</title>
+<link rel="icon" type="image/x-icon" href="https://lh4.googleusercontent.com/1_GD-qDPhYtj46KNnaxJoWRd2s9S8Hccwd_clWwnbm1IdUCQGpavPB-tdXmuyY9jGpTkiq3Lr7S6KYl7tq1us1hGpbjCRAuoGg1EOLG8lgfPCmmaAw8tlnVjgJeP4eT4jg=w1280">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>BHARAT INTERNSHIP</h1>
+  </header>
+  <main>
+    <form action="site(2).html">
+      <label for="name">Name*:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="fathername">Father Name*:</label>
+      <input type="text" id="fathername" name="fathername" required>
+
+      <label for="aadhar">Aadhar number*:</label>
+      <input type="number" id="aadhar" name="aadhar" required>
+
+      <label for="DOB">Date Of Birth*:</label>
+      <input type="date" id="DOB" name="DOB" onchange="calculateAge()" required>
+
+      <label>Gender*:</label><br>
+<label for="male">Male</label>
+      <input type="radio" id="male" name="gender" value="male" checked>
+      <br>
+<label for="female">Female</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      
+      <label for="age">Age*:</label>
+      <input type="text" id="age" name="age" readonly required>
+
+      <label for="phone">Phone number*:</label>
+      <input type="number" id="phone" name="phone" required>
+
+      <label for="email">Email*:</label>
+      <input type="text" id="email" name="email" required>
+
+      <button type="submit" id="saveButton">Save</button>
+    </form>
+
+    <!-- Navigation buttons -->
+    <a href="home.html"><button>prev</button></a>
+  </main>
+  <footer>
+   &copy; BHARAT INTERNSHIP 2024
+  </footer>
+  <script>
+    function validateForm() {
+      // Add your form validation logic here if needed
+      // If validation fails, return false to prevent form submission
+
+      // Enable the "next" button if the form is valid
+      document.getElementById('nextButton').disabled = false;
+      return true;
+    }
+
+    function calculateAge() {
+      var dob = new Date(document.getElementById("DOB").value);
+      var today = new Date();
+      var age = today.getFullYear() - dob.getFullYear();
+      var m = today.getMonth() - dob.getMonth();
+      if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) {
+        age--;
+      }
+      document.getElementById("age").value = age;
+    }
+  </script>
+</body>
+</html>

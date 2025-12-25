@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BHARAT INTERNSHIP</title>
+<link rel="icon" type="image/x-icon" href="https://lh4.googleusercontent.com/1_GD-qDPhYtj46KNnaxJoWRd2s9S8Hccwd_clWwnbm1IdUCQGpavPB-tdXmuyY9jGpTkiq3Lr7S6KYl7tq1us1hGpbjCRAuoGg1EOLG8lgfPCmmaAw8tlnVjgJeP4eT4jg=w1280">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>BHARAT INTERNSHIP</h1>
+  </header>
+  <main>
+
+    <form action="site(3).html" method="post" onsubmit="return validateForm()">
+
+      <label for="qualification">Qualification*:</label>
+      <select id="qualification" name="qualification" required>
+        <option>------Select your Education------</option>
+        <option>10th</option>
+        <option>Intermediate</option>
+        <option>Diploma</option>
+        <option>B.Tech Lateral Entry</option>
+        <option>B.Tech through EAMCET</option>
+      </select>
+
+      <label for="specialization">Specialization*:</label>
+      <input type="text" id="specialization" name="specialization" placeholder="Such as CSE, ECE, EEE, Mech, Civil, CSM" required>
+
+      <label for="collegeName">Name of College*:</label>
+      <input type="text" id="collegeName" name="collegeName" required>
+
+      <label for="collegeAddress">College Address:</label>
+      <input type="text" id="collegeAddress" name="collegeAddress" required>
+
+      <label for="percentage">Percentage of mark secured*:</label>
+      <input type="number" id="percentage" name="percentage" min="35" max="100" required>
+
+      <button type="submit" id="saveButton">Save</button>
+
+    </form>
+
+    <!-- Navigation buttons -->
+    <a href="site(1).html" align="center"><button>prev</button></a>&nbsp;
+<br><br><br>
+  </main>
+  <footer>
+    BHARAT INTERNSHIP 2024
+  </footer>
+  <script>
+    function validateForm() {
+      // Add your form validation logic here if needed
+      // If validation fails, return false to prevent form submission
+
+      // Enable the "next" button if the form is valid
+      document.getElementById('nextButton').disabled = false;
+      return true;
+    }
+  </script>
+</body>
+</html>

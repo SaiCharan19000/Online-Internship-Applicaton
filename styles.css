@@ -1,0 +1,148 @@
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Apply Caudex font to the whole page */
+body {
+    font-family: 'Caudex', serif;
+    background:  #FFFFFF;
+    height: 100%;
+}
+
+/* Header styling */
+header {
+    background: #12F39E;
+    color: #06038D;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Navigation styling */
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+li {
+    float: left;
+}
+
+li a {
+    display: block;
+    color: #fff;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Marquee styling */
+marquee {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: 100%;
+}
+
+/* Image styling */
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    height: 300px;
+}
+
+/* Content paragraph styling */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    margin: 20px 0;
+}
+
+/* Button styling */
+button {
+    background-color: #06038D;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 20px 0;
+}
+
+button:hover {
+    background-color: #00FFFF;
+}
+
+/* Footer styling */
+footer {
+    background: #12F39E;
+    color: #06038D;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+.app button {
+    padding: 15px 20px;
+    font-size: 18px;
+    left-margin:500px;
+    border: 2px solid #06038D;
+    border-radius: 50%; /* Make it circular */
+    cursor: pointer;
+    animation: colorChange 1s infinite alternate;
+color: #06038D;
+  } 
+@keyframes colorChange {
+  25% {
+    background-color: #FF671F;
+  }
+  75% {
+    background-color: #FFFFFF;
+  }
+  100% {
+    background-color: #046A38;
+  }
+}
+input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      box-sizing: border-box;
+      background-color: #fff;
+    }
+form {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+.bigstar {
+    color: red;
+}
+.end{
+padding: 20px;
+      text-align: center; /* Center-align the text */}
+.applicationid,
+    .home {
+      width: 48%; /* Adjust the width as needed */
+      box-sizing: border-box;
+      padding: 10px; /* Adjust the padding as needed */
+    }
+.parent{
+display:flex;
+}
+.child1,.child2{
+padding:10px;
+}
